@@ -1,7 +1,7 @@
 # My-webpage
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<<link rel="stylesheet" href="style.css">>
     <meta charset="UTF-8">
     <title>My Personal Business Website</title>
     <style>
